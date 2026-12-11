@@ -1,3 +1,7 @@
+### 2026-12-11 / 5.0.2
+
+- build: Updated dependencies and preserved Node.js 22 test support.
+
 ### 2025-11-27 / 4.0.2
 
 - fix: Correctly sort type only imports.
